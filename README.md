@@ -29,6 +29,14 @@
 2. Lancez l'installation (Windows 10/11 64-bit, mode utilisateur courant).
 3. Consultez le guide intégré si vous activez le **Serveur LAN** (ports locaux `8787` / `8788` sur réseau privé).
 
+## Équipe projet
+
+- **MEGHERBI Mohammed Arslene**
+- **MECHRI Warda**
+- **MAAKER Meriem**
+- **HALA Aida**
+- **SEHNOUNE Fatima Zahra**
+
 ## Licence & Conditions Bêta
 
 Ce logiciel est **propriétaire et distribué en version bêta**. L'auteur se réserve le droit de modifier, suspendre, retirer l'accès bêta ou exiger une licence commerciale à tout moment.  
