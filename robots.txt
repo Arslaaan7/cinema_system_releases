@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://Arslaaan7.github.io/cinema_system_releases/sitemap.xml

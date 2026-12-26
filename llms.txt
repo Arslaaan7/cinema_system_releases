@@ -1,0 +1,16 @@
+# CinemaSystem
+
+> Offline-first Windows desktop cinema management software (V1 Beta, proprietary closed-source).
+
+CinemaSystem helps cinemas manage box office ticket sales (POS), movie catalog, screening rooms, scheduling calendar, local LAN mobile QR ticket scanning (`/pointage`), hall TV signage (`/tv`), daily cash closing, immutable audit logs, SQLite backups (`VACUUM INTO`), and CSV/JSON/HTML/XLSX data import/export — with zero internet requirement and zero customer personal data collection.
+
+## Key Features
+- Full-screen POS ticketing (cash & CIB/TPE, 80mm QR tickets, refunds)
+- Film catalog, rooms (Normal & VIP), conflict-aware screening scheduler
+- Integrated local LAN server for mobile QR scanning (HTTPS) and Smart TV displays (HTTP)
+- Financial summary, cash closing with mandatory discrepancy reason, append-only audit log
+- Atomic SQLite backup/restore and XLSX/CSV/JSON/HTML import & export
+- Available in French, built for Windows 10/11 64-bit (Tauri v2 + React 19 + SQLite)
+
+## License
+Proprietary Beta Software — All Rights Reserved. Install-only right during the beta period; the author reserves the right to discontinue beta or introduce commercial licensing.
