@@ -27,6 +27,7 @@
 
 1. Téléchargez le dernier installeur Windows (`.exe`) depuis la page **Releases**.
 2. Lancez l'installation (Windows 10/11 64-bit, mode utilisateur courant).
+   > **Note Windows SmartScreen :** Lors de la première installation Windows, cliquez sur **Informations complémentaires → Exécuter quand même** (application Bêta non signée commercialement).
 3. Consultez le guide intégré si vous activez le **Serveur LAN** (ports locaux `8787` / `8788` sur réseau privé).
 
 ## Équipe projet
